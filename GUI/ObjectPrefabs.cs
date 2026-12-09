@@ -86,7 +86,7 @@ namespace ModSettings {
 			GameObject result = GameObject.Instantiate(ComboBoxPrefab);
 
 			Transform rebindingTab = optionsPanel.m_RebindingTab.transform;
-			GameObject originalButton = rebindingTab.FindChild("GameObject").FindChild("LeftSide").FindChild("Button_Rebinding").gameObject;
+			GameObject originalButton = rebindingTab.FindChild("GameObject").FindChild("Left").FindChild("Button_Rebinding").gameObject;
 			GameObject keybindingButton = GameObject.Instantiate(originalButton);
 
 			keybindingButton.transform.position = result.transform.FindChild("Label_Value").position;

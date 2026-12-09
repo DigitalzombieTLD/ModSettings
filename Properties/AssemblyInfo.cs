@@ -12,7 +12,7 @@ using System.Runtime.InteropServices;
 
 //Version numbers in C# are a set of 1 to 4 positive integers separated by periods.
 //Mods typically use 3 numbers. For example: 1.2.1
-//The mod version need specified in three places.
+//The mod version need specified in three places. FUCK FUCK FUCK
 [assembly: AssemblyVersion("2.2.6")]
 [assembly: AssemblyFileVersion("2.2.6")]
 [assembly: MelonInfo(typeof(ModSettingsMain), "ModSettings", "2.2.6", "Digitalzombie, zeobviouslyfakeacc", null)]
